@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f6f5f2"><title>Гистология — тренажёр микропрепаратов</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="app-shell">
+<header class="topbar"><a class="brand" href="#" id="homeLink"><span class="brand-mark">H</span><span><b>ГИСТОЛОГИЯ</b><small>тренажёр микропрепаратов</small></span></a><button class="icon-btn" id="themeBtn" aria-label="Сменить тему">◐</button></header>
+<main id="app">
+<section class="hero"><div class="eyebrow">ЭКЗАМЕНАЦИОННЫЕ ПРЕПАРАТЫ · СГМУ</div><h1>Узнавай. Подписывай.<br><em>Запоминай.</em></h1><p>Тренажёр по микропрепаратам и ситуационным задачам к экзамену. Три режима — от распознавания органа до применения знаний.</p></section>
+<section class="mode-grid">
+<button class="mode-card" data-mode="guess"><span class="mode-icon">◉</span><span class="mode-kicker">РЕЖИМ 01</span><strong>Угадай препарат</strong><small>Смотри на микрофотографию и выбери название препарата.</small><span class="mode-arrow">→</span></button>
+<button class="mode-card" data-mode="label"><span class="mode-icon">⌗</span><span class="mode-kicker">РЕЖИМ 02</span><strong>Подпиши цифры</strong><small>Найди на изображении номер и выбери, какая структура им обозначена.</small><span class="mode-arrow">→</span></button>
+<button class="mode-card" data-mode="task"><span class="mode-icon">✎</span><span class="mode-kicker">РЕЖИМ 03</span><strong>Задачи к билетам</strong><small>Решай ситуационные задачи по гистологии и проверяй себя по ответам из отдельного файла.</small><span class="mode-arrow">→</span></button>
+</section>
+<section class="stats-row"><div><b id="statDone">0</b><span>решено</span></div><div><b id="statAccuracy">—</b><span>точность</span></div><div><b id="statErrors">0</b><span>в ошибках</span></div></section>
+<section class="bottom-row"><button class="secondary" id="mistakesBtn">Повторить ошибки <span>↗</span></button><button class="secondary" id="allBtn">Все препараты <span>→</span></button></section>
+<p class="source-note">Источник изображений и подписей: «Экзаменационные препараты для всех факультетов.pdf». В режим задач добавлены 58 вопросов из файла «33_GISTA-Zadachi_1.doc». В двух заданиях исходный файл не содержит ответа.</p>
+</main>
+</div>
+<script src="app.js"></script>
+</body></html>
